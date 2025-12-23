@@ -1,0 +1,42 @@
+<!--
+    Level 1 
+    HTML/CSS 
+            Task 1
+             1.1 Build a basic form with a single input field and a submit button using HTML and CSS.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Form | Cognifyz Internship</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <!-- Form Card -->
+        <section class="card">
+            <h1>User Information</h1>
+            <p>Enter details and see them displayed below</p>
+
+            <form id="userForm">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <!-- Output Card -->
+        <section class="card output" id="outputBox">
+            <h2>Submitted Details</h2>
+            <p><strong>Name:</strong> <span id="displayName"> </span></p>
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
